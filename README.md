@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I am Megha Dafouti!
 
-<!--
-**Meghadafouti/Meghadafouti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me
 
-Here are some ideas to get you started:
+•⁠  ⁠B.Tech Computer Science student at K.R. Mangalam University.
+•⁠  ⁠Currently learning Python, Linux, Shell Scripting, and Git/GitHub.
+•⁠  ⁠Interested in Software Development, Problem Solving, and Data Structures.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technical Skills
+
+Category| Technologies
+Languages| Python, HTML, CSS
+Tools| Git, GitHub, VS Code
+Operating System| Linux, macOS
+Concepts| Problem Solving, File Handling, OOP, Version Control
+
+Featured Projects
+
+•⁠  ⁠CSE103 Lab Projects — Practicing Git workflows, repository management, coding, and documentation.
+•⁠  ⁠Expense Tracker — A Python project for tracking and organizing expenses.
+•⁠  ⁠Student Study Planner — A website built using HTML and CSS.
+
+Currently Working On
+
+•⁠  ⁠Improving my Python programming skills.
+•⁠  ⁠Learning Linux commands and Git workflows.
+•⁠  ⁠Building beginner-friendly projects.
+•⁠  ⁠Practicing problem-solving regularly.
+
+Connect With Me
+
+•⁠  ⁠LinkedIn: "My LinkedIn Profile"             www.linkedin.com/in/megha-dafouti-868692431 
+•⁠  ⁠GitHub: "My GitHub Profile" https://github.com/Meghadafouti⁠
+•⁠  ⁠Email: meghadafouti2006@gmail.com
