@@ -30,5 +30,7 @@ Currently Working On
 Connect With Me
 
 •⁠  ⁠LinkedIn: "My LinkedIn Profile"             www.linkedin.com/in/megha-dafouti-868692431 
-•⁠  ⁠GitHub: "My GitHub Profile" https://github.com/Meghadafouti⁠
+
+•⁠  ⁠GitHub: "My GitHub Profile" https://github.com/Meghadafouti
+⁠
 •⁠  ⁠Email: meghadafouti2006@gmail.com
